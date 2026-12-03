@@ -13,6 +13,7 @@
   <li><strong>AppID and SteamDB:</strong> Click the AppID to copy it, or open the game's SteamDB page from the shortcut beside it.</li>
   <li><strong>Forum tags:</strong> See topic tags in colors that match <a href="https://github.com/SubZeroPL/cs-rin-ru-enhanced-mod" rel="nofollow noopener">CS.RIN.RU Enhanced</a>.</li>
   <li><strong>Choose a game:</strong> Search by name or enter a Steam AppID or store URL, then save your selection for future visits.</li>
+  <li><strong>Tag filters:</strong> Show listings that match any or all of the Steam tags you select. Scan the page to find tags from other games.</li>
   <li><strong>Cached previews:</strong> Reuse saved game information and preload topics before hovering.</li>
 </ul>
 

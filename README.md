@@ -12,7 +12,7 @@ A userscript that displays Steam game information when hovering over game topic 
 
 ## Wiki and Code Review
 
-Version **4.11** keeps the game chooser open while you move to it. The [project wiki](docs/wiki/Home.md) covers behavior and architecture. See the [release checklist](RELEASE_CHECKLIST.md) and [Greasy Fork Markdown notes](GREASYFORK_CHANGELOG.md).
+Version **4.12** adds page filtering by Steam tags. The [project wiki](docs/wiki/Home.md) covers behavior and architecture. See the [release checklist](RELEASE_CHECKLIST.md) and [Greasy Fork Markdown notes](GREASYFORK_CHANGELOG.md).
 
 ## Features
 
@@ -23,6 +23,7 @@ Version **4.11** keeps the game chooser open while you move to it. The [project 
 - **Description** - Short game description from Steam
 - **Steam Reviews** - Plain Rating row with stars, positive percentage, Steam category and actual review count, plus distinct zero/error states
 - **Actual Steam Tags First** - Real Steam tags in the first meaningful preview, with no genre substitution
+- **Filter by Steam Tags** - Show listings that match any or all selected tags, and browse tags from other games on the page
 - **Release Date** - Game release information
 - **AppID Utility** - Click the Steam AppID to copy it, or use the compact external link to open SteamDB
 - **CS.RIN Thread Tags** - Shows bracketed topic tags in the hover card with OG CS.RIN.RU Enhanced-style colors

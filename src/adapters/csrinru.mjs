@@ -193,6 +193,7 @@ export function createCsrinruAdapter({ window: win, document: doc, cleanTitle, s
             rawTitle,
             url: url.href,
             link,
+            row,
             latestUrl: selectLatestTopicUrl(url.href, rowLinks, win.location.href),
             threadTags,
             explicitAppId: explicit.length === 1 ? explicit[0].appId : undefined
