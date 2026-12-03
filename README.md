@@ -2,13 +2,9 @@
 
 A userscript that displays Steam game information when hovering over game topic titles on CS.RIN.RU. Get Steam media, ratings, tags, AppID tools, SteamDB links, and latest-thread actions without leaving the forum list.
 
-<center>
-  <img
-    src="docs/images/steam-hover-preview.png"
-    alt="Clair Obscur: Expedition 33 preview on CS.RIN.RU"
-    style="max-width:100%; margin:8px 0;"
-  />
-</center>
+<p align="center">
+  <img src="docs/images/steam-hover-preview.png" alt="Clair Obscur: Expedition 33 preview on CS.RIN.RU">
+</p>
 
 ## Wiki and Code Review
 
